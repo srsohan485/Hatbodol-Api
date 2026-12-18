@@ -11,4 +11,5 @@ urlpatterns = [
     path("api/profile/", include("profiles.urls")),
     path("api/products/", include("products.urls")),
     path("api/chat/", include("chat.urls")),
+    path("api/locations/", include("locations.urls")),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
